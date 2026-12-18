@@ -1,0 +1,44 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '27 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-public-profile
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.repository == 'Karu-desu/Karu-desu' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Test the profile renderer
+        run: python3 -B scripts/test_profile.py
+      - name: Fetch public GitHub activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/profile_svg.py --live
+      - name: Verify the generated files
+        run: python3 -B scripts/profile_svg.py --verify
+      - name: Save changed public profile data and images
+        shell: python
+        run: |
+          import os
+          import subprocess
+
+          def git(*args, check=True):
+              return subprocess.run(["git", *args], check=check).returncode
+
+          files = ["activity.json", "assets/profile.svg", "assets/mobile.svg", "assets/profile-project.svg", "assets/mobile-project.svg"]
+          git("add", "--", *files)
+          code = git("diff", "--cached", "--quiet", "--", *files, check=False)
+          if code not in (0, 1):
+              raise SystemExit(code)
+          if code == 1:
+              git("config", "user.name", "github-actions[bot]")
+              git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+              git("commit", "-m", "Update public activity on profile", "--", *files)
+              git("push", "origin", "HEAD:" + os.environ["GITHUB_REF_NAME"])

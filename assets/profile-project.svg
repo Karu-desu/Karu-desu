@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="name desc">
+<title id="name">Karu-desu</title><desc id="desc">Open Loremember for Android.</desc><defs>
+<linearGradient id="case" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#311b26"/><stop offset=".5" stop-color="#1c151e"/><stop offset="1" stop-color="#24151e"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#220f1a"/><stop offset=".43" stop-color="#3a1425" stop-opacity=".95"/><stop offset=".72" stop-color="#25131e" stop-opacity=".24"/><stop offset="1" stop-color="#172032" stop-opacity=".22"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#1a101b" stop-opacity="0"/><stop offset="1" stop-color="#1a101b"/></linearGradient>
+<linearGradient id="rail" x2="0" y2="1"><stop stop-color="#ff846e"/><stop offset=".45" stop-color="#f35e52"/><stop offset="1" stop-color="#c34946"/></linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#090510" opacity=".13"/></pattern>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="#ffd2b8" stroke-width=".65" opacity=".065"/></pattern>
+<pattern id="rains" width="139" height="94" patternUnits="userSpaceOnUse"><path d="M10 9v16m60 45v5m-30-35v12m82-41v8m-22 46v10" stroke="#aadcff" opacity=".36"/></pattern>
+<pattern id="rule" width="19" height="6" patternUnits="userSpaceOnUse"><path d="M1 0V6" stroke="#b76366"/></pattern>
+<radialGradient id="bloom"><stop stop-color="white" stop-opacity=".09"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+@keyframes fall {to{transform:translateY(94px)}}
+@keyframes wink {0%,43%,46%,100%{transform:scaleY(1)}44%,45%{transform:scaleY(.09)}}
+@keyframes cursor {0%,55%{opacity:1}56%,100%{opacity:0}}
+@keyframes glint {0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes scanline {0%,100%{opacity:0}10%,88%{opacity:.35}100%{transform:translateY(98px)}}
+@media(prefers-reduced-motion:no-preference){
+.rain{animation:fall 2.1s linear infinite}
+.eyes{animation:wink 7s ease-in-out infinite}
+.caret{animation:cursor 1.65s steps(1) infinite}
+.light{animation:glint 4.5s ease-in-out infinite}
+.sweep{animation:scanline 10s linear infinite}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="900" height="200" fill="#1a101b"/>
+<path d="M29 18l8-8H59v175H29Z" fill="url(#rail)" stroke="none" stroke-width="1" />
+<rect x="29" y="19" width="30" height="166" fill="url(#scan)" stroke="none" />
+<path d="M64 10H845l26 26V172l-13 13H64Z" fill="url(#case)" stroke="#b55256" stroke-width="1.4" />
+<g transform="translate(49 165) rotate(-90)">
+<text x="0" y="0" fill="#461523" font-size="13" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="1.4">LOREMEMBER</text>
+</g>
+<rect x="65" y="36" width="805" height="135" fill="url(#scan)" stroke="none" opacity=".26"/>
+<g transform="translate(95 33) scale(1.83333) skewX(-4)" fill="#ff796b" fill-rule="evenodd" aria-label="PROJECTS"><path transform="translate(0)" d="M0 12V3L3 0H10V5L7 8H3V10ZM3 5.4H6L7 4.4V2.6H4.5L3 4Z"/><path transform="translate(12.4)" d="M0 12V3L3 0H10V5L7 8L11 12H7L3 8V12ZM3 5H6L7 4V2.5H4.5L3 4Z"/><path transform="translate(24.8)" d="M0 3L3 0H10V9L7 12H0ZM3 4V9.3H6L7 8.3V2.7H4.3Z"/><path transform="translate(37.2)" d="M7 2L10 0V9L7 12H0V7H3V9.2H6L7 8Z"/><path transform="translate(49.6)" d="M0 3L3 0H10L8 2.6H3V4.8H10L8 7.3H3V9.3H10L8 12H0Z"/><path transform="translate(62.0)" d="M0 3L3 0H10L8 2.7H4L3 4V9.2H10L7.2 12H0Z"/><path transform="translate(74.4)" d="M0 2.8L2.8 0H11V2.8H7V10L4 12V2.8Z"/><path transform="translate(86.80000000000001)" d="M3 0H11L8.5 2.6H3V4.6H10V9L7 12H0L2.6 9.4H7V7.3H0V3Z"/></g>
+<text x="840" y="52" fill="#cc9da1" font-size="14" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="1">ANDROID</text>
+<path d="M95 70H840" fill="none" stroke="#6e3d48" stroke-width="1" />
+<g transform="translate(97 93) scale(1.7500)" color="#ff82b5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2h16v20H5ZM2 6h5M2 12h5M2 18h5M11 8h6m-6 4h4"/></g>
+<text x="157" y="105" fill="#ffddd1" font-size="23" font-weight="700" font-family="'Segoe UI',Arial,sans-serif" text-anchor="start" letter-spacing="0">Loremember</text>
+<text x="157" y="133" fill="#ffddd1" font-size="17" font-weight="400" font-family="'Segoe UI',Arial,sans-serif" text-anchor="start" letter-spacing="0">An offline art commission tracker I made for a friend.</text>
+<text x="157" y="161" fill="#cc9da1" font-size="14" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="0">0 stars   /   0 forks</text>
+<path d="M721 96h119v34l-7 7h-112Z" fill="#78eff8" stroke="none" stroke-width="1" />
+<text x="740" y="122" fill="#122330" font-size="18" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="1">OPEN</text>
+<path d="M808 122l10-10m-9 0h9v9" fill="none" stroke="#122330" stroke-width="2" />
+</svg>
