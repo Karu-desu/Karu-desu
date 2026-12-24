@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="1287" viewBox="0 0 420 1287" role="img" aria-labelledby="name desc">
-<title id="name">Karu-desu</title><desc id="desc">Karu-desu, IT student. 47 contributions on 11 days in 365 days to 2026-12-23. Current streak 0 days. Best streak 3 days.</desc><defs>
+<title id="name">Karu-desu</title><desc id="desc">Karu-desu, IT student. 47 contributions on 11 days in 365 days to 2026-12-24. Current streak 0 days. Best streak 3 days.</desc><defs>
 <linearGradient id="case" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#311b26"/><stop offset=".5" stop-color="#1c151e"/><stop offset="1" stop-color="#24151e"/></linearGradient>
 <linearGradient id="shade"><stop stop-color="#220f1a"/><stop offset=".43" stop-color="#3a1425" stop-opacity=".95"/><stop offset=".72" stop-color="#25131e" stop-opacity=".24"/><stop offset="1" stop-color="#172032" stop-opacity=".22"/></linearGradient>
 <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#1a101b" stop-opacity="0"/><stop offset="1" stop-color="#1a101b"/></linearGradient>
@@ -196,7 +196,7 @@
 <text x="340.5" y="860" fill="#ffddd1" font-size="13" font-weight="600" font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle" letter-spacing="0">Roblox</text>
 <text x="340.5" y="877" fill="#ddafb0" font-size="11.3" font-weight="400" font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle" letter-spacing="0">Studio</text>
 <g transform="translate(36 918) scale(1.33333) skewX(-4)" fill="#ff796b" fill-rule="evenodd" aria-label="ACTIVITY"><path transform="translate(0)" d="M0 12V5L5 0H10V12H7V8H3V10ZM3 5.5H7V2.4H6Z"/><path transform="translate(12.4)" d="M0 3L3 0H10L8 2.7H4L3 4V9.2H10L7.2 12H0Z"/><path transform="translate(24.8)" d="M0 2.8L2.8 0H11V2.8H7V10L4 12V2.8Z"/><path transform="translate(37.2)" d="M0 2L3 0V10L0 12Z"/><path transform="translate(42.7)" d="M0 0H3V6.3L5 8.7 7 6.3V2L10 0V7L6 12H4L0 7Z"/><path transform="translate(55.1)" d="M0 2L3 0V10L0 12Z"/><path transform="translate(60.6)" d="M0 2.8L2.8 0H11V2.8H7V10L4 12V2.8Z"/><path transform="translate(73.0)" d="M0 0H3V3L5.5 6 8 3V0H11V4L7 8V10L4 12V8L0 4Z"/></g>
-<text x="399" y="933" fill="#cc9da1" font-size="10" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0.4">365 DAYS  /  23 DEC 2026</text>
+<text x="399" y="933" fill="#cc9da1" font-size="10" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0.4">365 DAYS  /  24 DEC 2026</text>
 <path d="M36 949H399" fill="none" stroke="#6e3d48" stroke-width="1" />
 <text x="81.375" y="978" fill="#78eff8" font-size="22" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="middle" letter-spacing="0">47</text>
 <text x="81.375" y="997" fill="#cc9da1" font-size="9.4" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="middle" letter-spacing="0.4">CONTRIBUTIONS</text>
@@ -210,7 +210,6 @@
 <text x="353.625" y="997" fill="#cc9da1" font-size="9.4" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="middle" letter-spacing="0.4">BEST STREAK</text>
 <path d="M308.25 964v33" fill="none" stroke="#6e3d48" stroke-width="1" />
 <path d="M36 1015H399" fill="none" stroke="#6e3d48" stroke-width="1" />
-<rect x="36.00" y="1067.55" width="5.48" height="5.48" fill="#3c2431"><title>2025-12-24 · 0</title></rect>
 <rect x="36.00" y="1074.40" width="5.48" height="5.48" fill="#3c2431"><title>2025-12-25 · 0</title></rect>
 <rect x="36.00" y="1081.25" width="5.48" height="5.48" fill="#3c2431"><title>2025-12-26 · 0</title></rect>
 <rect x="36.00" y="1088.09" width="5.48" height="5.48" fill="#3c2431"><title>2025-12-27 · 0</title></rect>
@@ -581,6 +580,7 @@
 <rect x="392.15" y="1053.85" width="5.48" height="5.48" fill="#78eff8"><title>2026-12-21 · 12</title></rect>
 <rect x="392.15" y="1060.70" width="5.48" height="5.48" fill="#3c2431"><title>2026-12-22 · 0</title></rect>
 <rect x="392.15" y="1067.55" width="5.48" height="5.48" fill="#3c2431"><title>2026-12-23 · 0</title></rect>
+<rect x="392.15" y="1074.40" width="5.48" height="5.48" fill="#3c2431"><title>2026-12-24 · 0</title></rect>
 <text x="36" y="1114" fill="#ff796b" font-size="11" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="0.4">LAST 30 DAYS</text>
 <text x="302" y="1114" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0">Less</text>
 <rect x="309" y="1105" width="9" height="9" fill="#3c2431" stroke="none" />
@@ -589,21 +589,20 @@
 <rect x="345" y="1105" width="9" height="9" fill="#ff866f" stroke="none" />
 <rect x="357" y="1105" width="9" height="9" fill="#78eff8" stroke="none" />
 <text x="399" y="1114" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0">More</text>
-<path d="M36.00 1161.67L48.52 1143.75L61.03 1168.83L73.55 1176.00L86.07 1172.42L98.59 1168.83L111.10 1176.00L123.62 1176.00L136.14 1176.00L148.66 1176.00L161.17 1172.42L173.69 1172.42L186.21 1176.00L198.72 1176.00L211.24 1176.00L223.76 1176.00L236.28 1176.00L248.79 1176.00L261.31 1176.00L273.83 1176.00L286.34 1176.00L298.86 1176.00L311.38 1176.00L323.90 1176.00L336.41 1165.25L348.93 1176.00L361.45 1140.17L373.97 1133.00L386.48 1176.00L399.00 1176.00V1176H36Z" fill="#78eff8" stroke="none" stroke-width="1" opacity=".08"/>
-<path d="M36.00 1161.67L48.52 1143.75L61.03 1168.83L73.55 1176.00L86.07 1172.42L98.59 1168.83L111.10 1176.00L123.62 1176.00L136.14 1176.00L148.66 1176.00L161.17 1172.42L173.69 1172.42L186.21 1176.00L198.72 1176.00L211.24 1176.00L223.76 1176.00L236.28 1176.00L248.79 1176.00L261.31 1176.00L273.83 1176.00L286.34 1176.00L298.86 1176.00L311.38 1176.00L323.90 1176.00L336.41 1165.25L348.93 1176.00L361.45 1140.17L373.97 1133.00L386.48 1176.00L399.00 1176.00" fill="none" stroke="#78eff8" stroke-width="1.6" />
-<circle cx="36.00" cy="1161.67" r="2.5" fill="#78eff8"/>
-<circle cx="48.52" cy="1143.75" r="2.5" fill="#78eff8"/>
-<circle cx="61.03" cy="1168.83" r="2.5" fill="#78eff8"/>
-<circle cx="86.07" cy="1172.42" r="2.5" fill="#78eff8"/>
-<circle cx="98.59" cy="1168.83" r="2.5" fill="#78eff8"/>
+<path d="M36.00 1143.75L48.52 1168.83L61.03 1176.00L73.55 1172.42L86.07 1168.83L98.59 1176.00L111.10 1176.00L123.62 1176.00L136.14 1176.00L148.66 1172.42L161.17 1172.42L173.69 1176.00L186.21 1176.00L198.72 1176.00L211.24 1176.00L223.76 1176.00L236.28 1176.00L248.79 1176.00L261.31 1176.00L273.83 1176.00L286.34 1176.00L298.86 1176.00L311.38 1176.00L323.90 1165.25L336.41 1176.00L348.93 1140.17L361.45 1133.00L373.97 1176.00L386.48 1176.00L399.00 1176.00V1176H36Z" fill="#78eff8" stroke="none" stroke-width="1" opacity=".08"/>
+<path d="M36.00 1143.75L48.52 1168.83L61.03 1176.00L73.55 1172.42L86.07 1168.83L98.59 1176.00L111.10 1176.00L123.62 1176.00L136.14 1176.00L148.66 1172.42L161.17 1172.42L173.69 1176.00L186.21 1176.00L198.72 1176.00L211.24 1176.00L223.76 1176.00L236.28 1176.00L248.79 1176.00L261.31 1176.00L273.83 1176.00L286.34 1176.00L298.86 1176.00L311.38 1176.00L323.90 1165.25L336.41 1176.00L348.93 1140.17L361.45 1133.00L373.97 1176.00L386.48 1176.00L399.00 1176.00" fill="none" stroke="#78eff8" stroke-width="1.6" />
+<circle cx="36.00" cy="1143.75" r="2.5" fill="#78eff8"/>
+<circle cx="48.52" cy="1168.83" r="2.5" fill="#78eff8"/>
+<circle cx="73.55" cy="1172.42" r="2.5" fill="#78eff8"/>
+<circle cx="86.07" cy="1168.83" r="2.5" fill="#78eff8"/>
+<circle cx="148.66" cy="1172.42" r="2.5" fill="#78eff8"/>
 <circle cx="161.17" cy="1172.42" r="2.5" fill="#78eff8"/>
-<circle cx="173.69" cy="1172.42" r="2.5" fill="#78eff8"/>
-<circle cx="336.41" cy="1165.25" r="2.5" fill="#78eff8"/>
-<circle cx="361.45" cy="1140.17" r="2.5" fill="#78eff8"/>
-<circle cx="373.97" cy="1133.00" r="2.5" fill="#ff796b"/>
-<text x="36" y="1196" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="0">Nov 24</text>
-<text x="217.5" y="1196" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="middle" letter-spacing="0">45 contributions</text>
-<text x="399" y="1196" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0">Dec 23</text>
+<circle cx="323.90" cy="1165.25" r="2.5" fill="#78eff8"/>
+<circle cx="348.93" cy="1140.17" r="2.5" fill="#78eff8"/>
+<circle cx="361.45" cy="1133.00" r="2.5" fill="#ff796b"/>
+<text x="36" y="1196" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="0">Nov 25</text>
+<text x="217.5" y="1196" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="middle" letter-spacing="0">41 contributions</text>
+<text x="399" y="1196" fill="#cc9da1" font-size="11" font-weight="400" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0">Dec 24</text>
 <path d="M36 1215H399" fill="none" stroke="#6e3d48" stroke-width="1" />
 <text x="36" y="1238" fill="#cc9da1" font-size="10.5" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="start" letter-spacing="0.4">INDEXED COMMITS</text>
 <text x="205.5" y="1238" fill="#78eff8" font-size="14" font-weight="700" font-family="Consolas,'Liberation Mono',monospace" text-anchor="end" letter-spacing="0">3</text>
